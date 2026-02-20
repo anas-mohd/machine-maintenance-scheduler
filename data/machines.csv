@@ -1,0 +1,16 @@
+id,name,type,location,status,installDate,lastMaintenanceDate,manufacturer,model,serialNumber
+M001,CNC Lathe Alpha,CNC Lathe,Building A - Floor 1,operational,2020-03-15,2026-01-10,Haas Automation,ST-20Y,HA-ST20Y-4421
+M002,Hydraulic Press Beta,Hydraulic Press,Building A - Floor 2,needs-maintenance,2018-07-22,2025-11-05,Schuler,PSH-200,SCH-PSH200-1187
+M003,Welding Robot Gamma,Welding Robot,Building B - Floor 1,operational,2021-11-01,2026-02-01,FANUC,ARC Mate 100iD,FNC-AM100-7823
+M004,Conveyor System Delta,Conveyor Belt,Building B - Floor 1,operational,2019-05-10,2025-12-20,Siemens,SC-400,SIE-SC400-3345
+M005,Injection Molder Epsilon,Injection Molder,Building C - Floor 1,down,2017-09-14,2025-10-15,Engel,Victory 500,ENG-V500-9012
+M006,Packaging Unit Zeta,Packaging Machine,Building C - Floor 2,operational,2022-01-20,2026-01-28,Bosch,PFD-2000,BSH-PFD2K-5567
+M007,Assembly Line Eta,Assembly Robot,Building A - Floor 3,needs-maintenance,2020-08-05,2025-09-30,ABB,IRB 6700,ABB-IRB67-2234
+M008,Paint Booth Theta,Paint Sprayer,Building D - Floor 1,operational,2021-04-18,2026-02-10,Graco,ProMix PD2K,GRC-PD2K-8891
+M009,Quality Scanner Iota,Inspection System,Building A - Floor 1,operational,2023-02-14,2026-01-15,Keyence,XG-X2900,KEY-XGX29-1145
+M010,Drill Press Kappa,Drill Press,Building B - Floor 2,down,2016-12-01,2025-08-20,Makino,F5,MAK-F5-6678
+M011,Laser Cutter Lambda,Laser Cutter,Building D - Floor 2,operational,2022-06-30,2026-02-05,Trumpf,TruLaser 3030,TRU-TL30-4456
+M012,Forklift Mu,Electric Forklift,Warehouse 1,operational,2021-09-12,2026-01-22,Toyota,8FBMT25,TOY-8FB25-7789
+M013,Compressor Nu,Air Compressor,Utility Room,needs-maintenance,2019-01-25,2025-11-18,Atlas Copco,GA 75,ATC-GA75-3312
+M014,Generator Xi,Backup Generator,Utility Room,operational,2020-11-08,2026-01-05,Caterpillar,C15,CAT-C15-9945
+M015,3D Printer Omicron,3D Printer,Building A - Floor 3,operational,2023-08-20,2026-02-12,Stratasys,F370CR,STR-F370-2278

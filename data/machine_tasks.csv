@@ -1,0 +1,33 @@
+id,machineId,taskType,description,priority,scheduledDate,status,assignedTo,estimatedDuration,completedDate,notes
+T001,M001,Preventive,Spindle bearing lubrication and alignment check,medium,2026-02-25,pending,Rajesh Kumar,2h,,Quarterly maintenance
+T002,M002,Corrective,Hydraulic fluid leak repair on main cylinder,critical,2026-02-18,overdue,Amit Sharma,4h,,Leak detected during inspection
+T003,M003,Preventive,Welding torch tip replacement and calibration,low,2026-03-01,pending,Priya Singh,1h,,Scheduled tip life cycle replacement
+T004,M004,Inspection,Belt tension and roller alignment inspection,medium,2026-02-22,pending,Suresh Reddy,1.5h,,Monthly check
+T005,M005,Corrective,Injection screw barrel replacement,critical,2026-02-17,overdue,Vikram Patel,8h,,Machine down - barrel wear detected
+T006,M005,Preventive,Heater band replacement and temp calibration,high,2026-02-28,pending,Vikram Patel,3h,,Post barrel replacement maintenance
+T007,M006,Preventive,Seal replacement on carton erector unit,low,2026-03-05,pending,Anita Desai,2h,,Annual seal replacement
+T008,M007,Corrective,Joint servo motor replacement - Axis 3,high,2026-02-20,in-progress,Kiran Naidu,6h,,Servo error codes detected
+T009,M008,Inspection,Paint nozzle flow rate calibration,medium,2026-02-27,pending,Deepak Joshi,1h,,Monthly quality check
+T010,M009,Preventive,Camera lens cleaning and lighting adjustment,low,2026-03-10,pending,Megha Gupta,0.5h,,Quarterly cleaning
+T011,M010,Corrective,Spindle motor rewind and bearing replacement,critical,2026-02-15,overdue,Rajesh Kumar,10h,,Machine down since Feb 10
+T012,M010,Inspection,Coolant system flush and filter replacement,medium,2026-03-01,pending,Rajesh Kumar,2h,,Pending motor repair completion
+T013,M011,Preventive,Laser source gas refill and mirror alignment,high,2026-02-24,pending,Sanjay Mishra,3h,,Critical for cut quality
+T014,M012,Inspection,Battery health check and hydraulic fluid level,low,2026-03-08,pending,Ravi Tiwari,1h,,Monthly forklift inspection
+T015,M013,Corrective,Air filter replacement and valve rebuild,high,2026-02-19,overdue,Suresh Reddy,4h,,Pressure drop detected
+T016,M014,Preventive,Oil change and coolant flush,medium,2026-03-15,pending,Deepak Joshi,3h,,Semi-annual service
+T017,M001,Inspection,Tool holder runout measurement,low,2026-03-03,pending,Rajesh Kumar,1h,,Quality audit requirement
+T018,M003,Preventive,Wire feeder maintenance and gas flow check,medium,2026-03-12,pending,Priya Singh,1.5h,,Bi-monthly service
+T019,M006,Inspection,Weight accuracy verification and sensor check,medium,2026-02-26,pending,Anita Desai,1h,,Compliance check
+T020,M008,Preventive,Booth filter replacement and exhaust check,high,2026-02-23,pending,Deepak Joshi,2h,,Fire safety compliance
+T021,M011,Inspection,Cut quality assessment on test plates,medium,2026-03-02,pending,Sanjay Mishra,1h,,Post gas refill verification
+T022,M015,Preventive,Print head cleaning and calibration,low,2026-03-06,pending,Megha Gupta,1h,,Monthly maintenance
+T023,M002,Preventive,Die cushion pressure adjustment,medium,2026-03-10,pending,Amit Sharma,2h,,After corrective repair
+T024,M004,Preventive,Motor lubrication and gearbox oil check,low,2026-03-15,pending,Suresh Reddy,1.5h,,Quarterly service
+T025,M007,Inspection,Full axis calibration and repeatability test,high,2026-03-01,pending,Kiran Naidu,4h,,Post servo replacement verification
+T026,M009,Corrective,Replace defective illumination LED array,medium,2026-02-21,pending,Megha Gupta,2h,,Intermittent lighting failure
+T027,M012,Preventive,Tire replacement and brake inspection,medium,2026-03-20,pending,Ravi Tiwari,3h,,Annual tire replacement
+T028,M013,Preventive,Belt drive tension and motor alignment,medium,2026-03-08,pending,Suresh Reddy,2h,,Post corrective maintenance
+T029,M014,Inspection,Load bank test and transfer switch check,high,2026-03-01,pending,Deepak Joshi,4h,,Annual compliance test
+T030,M015,Inspection,Dimensional accuracy verification,low,2026-03-18,pending,Megha Gupta,1.5h,,Monthly quality check
+T031,M001,Preventive,Coolant concentration check and top-up,low,2026-02-20,completed,Rajesh Kumar,0.5h,2026-02-20,Completed on schedule
+T032,M003,Preventive,Safety sensor testing and recalibration,medium,2026-02-10,completed,Priya Singh,1h,2026-02-10,All sensors passed
